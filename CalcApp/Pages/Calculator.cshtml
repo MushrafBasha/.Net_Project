@@ -1,0 +1,27 @@
+@page
+@model CalculatorModel
+
+<link rel="stylesheet" href="~/css/calculator.css" />
+
+<div class="calculator">
+    <h2>Calculator</h2>
+
+    <form method="post">
+        <input type="text" class="display" value="@Model.Result" readonly />
+
+        <div class="buttons">
+            <button type="submit" name="Operation" value="+">+</button>
+            <button type="submit" name="Operation" value="-">-</button>
+            <button type="submit" name="Operation" value="*">*</button>
+            <button type="submit" name="Operation" value="/">/</button>
+        </div>
+
+        <input type="number" name="Num1" placeholder="First number" required />
+        <input type="number" name="Num2" placeholder="Second number" required />
+
+        <button class="equal" type="submit">= Calculate</button>
+        <button type="reset">C</button>
+    </form>
+</div>
+
+<p>Result: @Model.Result</p>
